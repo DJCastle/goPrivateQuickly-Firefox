@@ -13,7 +13,8 @@
 // Firefox requires the extension to be allowed in private windows before it can
 // open one programmatically. If that access hasn't been granted yet, the click
 // opens onboarding (which walks the user through enabling it) rather than
-// failing silently.
+// failing silently. If access is granted and Firefox still refuses, the click
+// opens onboarding in its "private windows are turned off" state.
 //
 // Notes:
 //   - This runs as a non-persistent event page on Firefox. The same `chrome.*`
@@ -63,9 +64,12 @@ refreshIconForFocusedWindow();
 
 // ---- Toolbar click: open a private window ------------------------------
 
-async function openOnboarding() {
+// `reason` tells the page why it was opened: "blocked" means GPQ is allowed in
+// private windows but Firefox still refused to open one.
+async function openOnboarding(reason) {
+  const page = reason ? `onboarding.html?reason=${reason}` : "onboarding.html";
   try {
-    await chrome.tabs.create({ url: chrome.runtime.getURL("onboarding.html") });
+    await chrome.tabs.create({ url: chrome.runtime.getURL(page) });
   } catch (err) {
     console.warn("Go Private Quickly: could not open onboarding —", err);
   }
@@ -88,10 +92,11 @@ chrome.action.onClicked.addListener(async () => {
   try {
     await chrome.windows.create({ incognito: true });
   } catch (err) {
-    // Access was reported but the window still failed — fall back to
-    // onboarding so the user has a path forward instead of a dead click.
+    // Access was granted but the window still failed — in practice private
+    // browsing is turned off for this Firefox (an organization's policy or
+    // parental controls). Say so, rather than showing "You're all set."
     console.warn("Go Private Quickly: could not open private window —", err);
-    await openOnboarding();
+    await openOnboarding("blocked");
   }
 });
 

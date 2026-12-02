@@ -26,6 +26,10 @@ node build.mjs
       the onboarding page instead of failing silently.
 - [ ] After setting "Run in Private Windows: Allow," clicking the icon opens a
       private window.
+- [ ] With private browsing turned off by policy (`DisablePrivateBrowsing`) and
+      GPQ allowed in private windows, clicking the icon opens the welcome page
+      in its "Private windows are turned off in this browser" state — not
+      "You're all set."
 - [ ] Multiple private windows can be opened safely; repeated clicks don't error.
 - [ ] Normal (non-private) browsing settings remain unchanged throughout.
 

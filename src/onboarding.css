@@ -71,6 +71,8 @@ h2 {
   flex-wrap: wrap;
 }
 
+.hint { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-muted); }
+
 .copy-row {
   display: flex;
   align-items: center;

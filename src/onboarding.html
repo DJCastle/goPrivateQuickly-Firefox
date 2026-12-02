@@ -41,6 +41,20 @@
         </p>
       </div>
 
+      <div id="permission-blocked" hidden>
+        <p class="status warning">
+          <span class="status-icon" aria-hidden="true">!</span>
+          <span>
+            <strong>Private windows are turned off in this browser.</strong>
+            GPQ is set up correctly, but Firefox refused to open a private
+            window. That usually means private browsing has been turned off
+            by an organization (a work or school computer) or by parental
+            controls. GPQ can't change that &mdash; only whoever manages this
+            computer can.
+          </span>
+        </p>
+      </div>
+
       <div id="permission-missing" hidden>
         <p class="status warning">
           <span class="status-icon" aria-hidden="true">!</span>
@@ -74,6 +88,12 @@
         <p class="recheck-note">
           Still seeing these steps after flipping the switch?
           <button id="recheck" type="button">Re-check</button>
+        </p>
+
+        <p class="hint">
+          If that setting is missing or changes nothing, private windows are
+          probably turned off on this computer &mdash; often by an
+          organization or parental controls &mdash; and GPQ can't open them.
         </p>
       </div>
     </section>
