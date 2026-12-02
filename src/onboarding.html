@@ -50,11 +50,19 @@
 
         <ol class="steps">
           <li>
-            <button id="open-settings-page" type="button" class="primary">
-              Open settings
-            </button>
+            Open Firefox's Add-ons page: open the Firefox menu and choose
+            &ldquo;Add-ons and themes,&rdquo; or paste this into your address
+            bar:
+            <div class="copy-row">
+              <code id="settings-url">about:addons</code>
+              <button id="copy-url" type="button">Copy</button>
+            </div>
           </li>
-          <li id="step-toggle"></li>
+          <li>
+            On the Add-ons page, click &ldquo;Go Private Quickly,&rdquo; then
+            scroll down to about the middle and set &ldquo;Run in Private
+            Windows&rdquo; to &ldquo;Allow.&rdquo;
+          </li>
           <li>
             That's it &mdash; flipping that switch finishes setup. You don't
             need to return to this page; it updates on its own, and may close
@@ -62,16 +70,6 @@
             private window.
           </li>
         </ol>
-
-        <div id="manual-fallback" hidden>
-          <p class="fallback-note">
-            If a new tab didn't open, paste this into your address bar instead:
-          </p>
-          <div class="copy-row">
-            <code id="settings-url"></code>
-            <button id="copy-url" type="button">Copy</button>
-          </div>
-        </div>
 
         <p class="recheck-note">
           Still seeing these steps after flipping the switch?

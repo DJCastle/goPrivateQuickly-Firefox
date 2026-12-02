@@ -71,9 +71,6 @@ h2 {
   flex-wrap: wrap;
 }
 
-.fallback-note { margin: 0 0 6px; font-size: 13px; color: var(--text-muted); }
-#manual-fallback { margin: 0 0 14px; }
-
 .copy-row {
   display: flex;
   align-items: center;

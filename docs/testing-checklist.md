@@ -32,8 +32,9 @@ node build.mjs
 ## Onboarding
 
 - [ ] On first install the welcome page opens automatically (once).
-- [ ] "Open Add-ons settings" opens `about:addons` (or reveals the copy-paste
-      fallback if Firefox refuses).
+- [ ] Step 1 gives the menu route and a copyable `about:addons`; **Copy** puts
+      it on the clipboard. (There is no "open" button: Firefox does not let an
+      extension open `about:addons`.)
 - [ ] After setting "Run in Private Windows: Allow," **Re-check** flips the page
       to the "You're all set" state.
 
