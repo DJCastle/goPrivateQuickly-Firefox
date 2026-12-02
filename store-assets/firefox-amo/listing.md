@@ -7,9 +7,9 @@ the Chrome Web Store and has different limits.
 
 ---
 
-## Release notes — 1.2.1
+## Release notes — 1.2.2
 
-> Fixed the welcome page's description of the toolbar icon: it turns to the muted silver mask in private windows and shows full color otherwise.
+> Go Private Quickly now requests no permissions at all and stores nothing. Each window's toolbar icon shows its own state, so a normal window never shows the private mask. The welcome page's setup step no longer relies on a button Firefox doesn't allow, and it now tells you plainly when private windows are turned off on your computer.
 
 ## Add-on name
 

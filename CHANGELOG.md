@@ -5,6 +5,32 @@ All notable changes to this extension are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Version scheme: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.2] — unreleased
+
+### Changed
+
+- **GPQ now requests no permissions at all.** The `storage` permission, used
+  only to remember that the welcome page had been shown, is gone: the browser
+  already opens the welcome page once per installation. Nothing is stored.
+  Updating shows no permission prompt.
+- **Each window's toolbar icon shows its own state.** With a normal and a
+  private window side by side, the normal one keeps the full-color mask and
+  the private one shows the silver mask, whichever has focus. Before, both
+  followed the focused window.
+
+### Fixed
+
+- The welcome page's "Open Add-ons settings" button could not work: Firefox
+  does not let an extension open `about:addons`. The page now gives the menu
+  route and a copyable address from the start.
+- When private browsing is turned off on the computer (an organization's
+  policy, parental controls), a click no longer leads to "You're all set."
+  The welcome page says private windows are turned off and who can change it.
+
+### Removed
+
+- Outdated screenshots of the 1.0.0 popup from `store-assets/`.
+
 ## [1.2.1] — 2026-10-05
 
 ### Fixed
