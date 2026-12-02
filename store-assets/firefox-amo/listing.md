@@ -93,10 +93,25 @@ Questions or problems: support@codecraftedapps.com
 
 ## Screenshots (up to 10; AMO recommends at least 4)
 
-Upload the three files in this folder. They show the 1.2.1 UI: the toolbar
-icon in a normal and a private window, and the welcome page with the corrected
-icon wording. AMO accepts native size as-is and displays it scaled — no
-resizing needed.
+No screenshot files are kept in this folder at the moment. The three that were
+here showed the 1.0.0 popup and Hardened Private Mode, both since removed, and
+were deleted in 1.2.2.
+
+The live listing carries three screenshots, with these captions:
+
+1. "One click opens a fresh Firefox Private Browsing window — straight from
+   your toolbar." (toolbar icon in a private window: silver mask)
+2. "A one-time welcome page walks you through the single setup step. That's
+   it." (the welcome page in its setup state)
+3. "Your toolbar icon shows where you are: full-color in a normal window,
+   dimmed silver in a private one." (toolbar icon in a normal window)
+
+**Screenshot 2 must be retaken for 1.2.2.** The one on the listing predates
+1.2.1: it still describes the icon colors in reverse and shows the "Open
+Add-ons settings" button that 1.2.2 removed. Capture from a clean Firefox
+profile so no account, bookmarks or other add-ons appear, save the new files
+here, and upload them. AMO accepts native size as-is and displays it scaled —
+no resizing needed.
 
 ## Notes for AMO reviewers (paste into "Notes to reviewer" field)
 
