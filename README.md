@@ -21,9 +21,9 @@ works the same way: one click, a private window. GPQ changes no browser
 settings on either build. (The Chromium build's optional Hardened Private
 Mode was removed in its 1.3.0 release.)
 
-The toolbar icon also reflects whether the currently focused window is
-private — a vivid purple-and-gold mask when you're in a normal window, a
-muted silver mask when you're in a private (secure) one.
+Each window's toolbar icon also shows whether that window is private — a
+vivid purple-and-gold mask in a normal window, a muted silver mask in a
+private (secure) one.
 
 ## What it does NOT do
 

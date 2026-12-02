@@ -2,7 +2,7 @@
 //
 // Responsibilities:
 //   - Toolbar click opens a new private window.
-//   - Toolbar icon reflects whether the currently focused window is private
+//   - Each window's toolbar icon shows whether that window is private
 //     (muted silver mask when private, colorful otherwise).
 //   - On first install, open the onboarding page once.
 //
@@ -40,27 +40,37 @@ const ACTIVE_ICONS = {
   128: `icons/${ICON_STYLE}/icon-active-128.png`,
 };
 
-async function refreshIconForFocusedWindow() {
+// Firefox lets an extension set the toolbar icon per window (`windowId`), so
+// each window carries its own icon: a normal window never shows the private
+// mask just because a private window has focus. A window's privacy never
+// changes after it opens, so the icon is set once when the window is created.
+async function setIconForWindow(win) {
   try {
-    const windows = await chrome.windows.getAll();
-    const focused = windows.find((w) => w.focused);
-    const isPrivate = Boolean(focused && focused.incognito);
     await chrome.action.setIcon({
-      path: isPrivate ? ACTIVE_ICONS : INACTIVE_ICONS,
+      path: win.incognito ? ACTIVE_ICONS : INACTIVE_ICONS,
+      windowId: win.id,
     });
   } catch {
-    // getAll/setIcon can throw briefly during shutdown or window-close
-    // races. Safe to ignore — the next event will resync the icon.
+    // setIcon can throw if the window closed in the meantime. Safe to ignore.
   }
 }
 
-chrome.windows.onFocusChanged.addListener(refreshIconForFocusedWindow);
-chrome.windows.onCreated.addListener(refreshIconForFocusedWindow);
-chrome.windows.onRemoved.addListener(refreshIconForFocusedWindow);
+async function setIconsForAllWindows() {
+  try {
+    const windows = await chrome.windows.getAll();
+    await Promise.all(windows.map(setIconForWindow));
+  } catch {
+    // getAll can throw briefly during shutdown. Safe to ignore — the next
+    // startup will set the icons again.
+  }
+}
 
-// Run once at event-page startup so the icon is correct as soon as the
-// extension wakes up (e.g., after the event page was unloaded).
-refreshIconForFocusedWindow();
+chrome.windows.onCreated.addListener(setIconForWindow);
+
+// Run at event-page startup to cover windows that were already open when the
+// extension loaded (install, update, browser start, or being allowed in
+// private windows, which reloads the extension).
+setIconsForAllWindows();
 
 // ---- Toolbar click: open a private window ------------------------------
 

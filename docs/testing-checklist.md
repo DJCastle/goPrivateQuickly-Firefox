@@ -19,9 +19,11 @@ node build.mjs
 
 - [ ] Clicking the toolbar icon opens a new private window immediately — there
       is no popup.
-- [ ] The toolbar icon reflects window state: private-state mask while a private
-      window is focused, normal mask otherwise; it updates as focus moves
-      between windows.
+- [ ] The toolbar icon reflects each window's own state: with a normal and a
+      private window side by side, the private one shows the private-state
+      mask and the normal one keeps the normal mask, whichever has focus.
+- [ ] Windows that were already open when the extension loads (browser start,
+      update, after "Run in Private Windows: Allow") show the right icon.
 - [ ] If GPQ is **not yet allowed in private windows**, clicking the icon opens
       the onboarding page instead of failing silently.
 - [ ] After setting "Run in Private Windows: Allow," clicking the icon opens a
