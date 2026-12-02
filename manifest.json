@@ -4,9 +4,6 @@
   "short_name": "GPQ",
   "version": "1.2.1",
   "description": "Open a new private window with one click, right from your toolbar. Free, open source, and genuinely zero-tracking.",
-  "permissions": [
-    "storage"
-  ],
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self'"
   },

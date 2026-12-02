@@ -20,7 +20,8 @@
 //   - This runs as a non-persistent event page on Firefox. The same `chrome.*`
 //     surface used here is available there.
 //   - The event page can be unloaded when idle — never cache state in module
-//     scope. Every event handler re-derives state from the browser.
+//     scope. Every event handler re-derives state from the browser. Nothing
+//     is stored: GPQ requests no permissions at all.
 
 // Ships a single icon style ("venetian-mask"). To add more styles
 // later, drop additional <style>/ folders under src/icons/.
@@ -112,21 +113,9 @@ chrome.action.onClicked.addListener(async () => {
 
 // ---- First-install onboarding ------------------------------------------
 
-const ONBOARDING_SHOWN_KEY = "onboardingShown";
-
+// The browser sends reason "install" once per installation, so nothing needs
+// remembering — which is why GPQ requests no permissions and stores nothing.
 chrome.runtime.onInstalled.addListener(async (details) => {
   if (details.reason !== "install") return;
-  try {
-    const res = await chrome.storage.local.get({ [ONBOARDING_SHOWN_KEY]: false });
-    if (res[ONBOARDING_SHOWN_KEY]) return;
-    await chrome.storage.local.set({ [ONBOARDING_SHOWN_KEY]: true });
-  } catch {
-    // If storage is unavailable, still show onboarding — the worst
-    // case is the user sees it twice on a future reinstall.
-  }
-  try {
-    await chrome.tabs.create({ url: chrome.runtime.getURL("onboarding.html") });
-  } catch (err) {
-    console.warn("Go Private Quickly: could not open onboarding —", err);
-  }
+  await openOnboarding();
 });

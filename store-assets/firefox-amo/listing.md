@@ -59,7 +59,7 @@ PRIVACY, FOR REAL
 - No data collection. None.
 - No analytics, no telemetry, no error reporting.
 - Zero network requests — the extension never connects to the internet, period.
-- The only permission it requests on Firefox is "storage," used only to remember that you've seen the one-time welcome page. There are no settings to store.
+- It requests no permissions at all and stores nothing.
 - No third-party code, no CDNs, no remote scripts. It's open source, so you can read every line.
 
 ONE-TIME SETUP
@@ -106,14 +106,16 @@ new private/incognito window.
 
 PERMISSIONS
 
-- "storage" — used solely to persist a single onboardingShown flag so
-  the one-time welcome page doesn't re-open. No settings and no personal
-  data are stored.
-- "incognito": "spanning" — required so the same extension instance
-  serves both normal and private windows.
+None. The manifest has no "permissions" key and the extension stores
+nothing. ("storage" was requested up to 1.2.1 for a first-run flag and
+was removed in 1.2.2: runtime.onInstalled with reason "install" already
+fires once per installation.)
 
-This extension does NOT request the "privacy" permission and changes no
-browser settings — it only opens private windows.
+"incognito": "spanning" is set so the same extension instance serves
+both normal and private windows.
+
+The extension changes no browser settings — it only opens private
+windows.
 
 No host permissions, no content scripts, no tabs permission, no
 activeTab. The extension does not read, modify, or inject anything

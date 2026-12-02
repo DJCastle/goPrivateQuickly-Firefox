@@ -71,12 +71,12 @@ can't open private ones on your behalf.
 
 ## Permissions
 
-Only `"storage"` — used solely to remember that you've already seen the
-one-time welcome page. There are no user settings to store on Firefox.
-Firefox's `BrowserSetting` API has no private-session scope, so this build
-never requests `privacy` and never changes global privacy settings.
+None. GPQ requests no permissions at all, stores nothing, and changes no
+browser settings. (Versions before 1.2.2 requested `"storage"` to remember
+that the welcome page had been shown; the browser already guarantees that,
+so the permission was dropped.)
 
-GPQ does not request and does not have access to your tabs, history,
+GPQ does not have access to your tabs, history,
 cookies, bookmarks, downloads, any specific websites, or any VPN/other
 installed software. Full justification lives in
 [`docs/permissions.md`](docs/permissions.md) and the

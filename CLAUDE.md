@@ -70,7 +70,7 @@ ever lands here.
 1. **No analytics, telemetry, error reporting, or crash reporting.** Ever.
 2. **No remote code loading or execution.** All code ships in the package.
 3. **No host permissions, no `tabs`, no `activeTab`** unless genuinely needed.
-   Current permissions: `["storage"]` only.
+   Current permissions: none (`storage` was dropped in 1.2.2).
 4. **No `eval()`, no `new Function()`, no inline event handlers.**
 5. **No content scripts** — GPQ needs no DOM access on real pages.
 6. **No bundler, no TypeScript, no framework.** Vanilla JS, single source tree.
@@ -81,7 +81,8 @@ ever lands here.
 - `manifest.json` is the single source of truth (no more base+overlay merge).
 - `chrome.*` namespace throughout (Firefox supports it for every API GPQ needs);
   each source file under ~150 lines.
-- No state in module scope — re-read from `chrome.storage` on every event.
+- No state in module scope and nothing stored — re-derive from the browser on
+  every event.
 - Don't add `web_accessible_resources` unless a feature truly needs it.
 
 ## Known issues / don't reintroduce
@@ -91,8 +92,9 @@ ever lands here.
 - **Default-disabled in private windows.** Users enable per-extension in
   `about:addons`; onboard via `chrome.extension.isAllowedIncognitoAccess()`. The
   toolbar handler relies on this check to route to onboarding instead of failing.
-- **Storage** — the Firefox build writes only the `onboardingShown` flag to
-  `chrome.storage.local` (no sync, no user settings).
+- **No storage, no permissions (1.2.2).** `runtime.onInstalled` with reason
+  `"install"` fires once per installation, so the old `onboardingShown` flag
+  did no work. Don't reintroduce `storage` to remember first-run.
 - **Firefox for Android is permanently out of scope** (verified 2026-09-01).
   Android Firefox implements no `windows` API at all — `windows`, `windows.create`,
   and its `incognito` option are all `version_added: false` in MDN's compat data.

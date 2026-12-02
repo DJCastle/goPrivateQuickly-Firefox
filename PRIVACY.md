@@ -1,14 +1,13 @@
 # Privacy Policy — Go Private Quickly (GPQ)
 
-**Last updated:** October 7, 2026
+**Last updated:** December 1, 2026
 
 ## The short version
 
 Go Private Quickly does not collect, store, transmit, sell, share, or
 otherwise process any personal data. No analytics. No tracking. No
-telemetry. No network requests at all. The only thing it remembers is
-a single flag saying you've seen the welcome page, and that lives
-exclusively in your browser.
+telemetry. No network requests at all. It asks your browser for no
+permissions and stores nothing.
 
 If you're the kind of person who only reads the short version, you're
 done. Thanks for caring about privacy.
@@ -17,12 +16,8 @@ done. Thanks for caring about privacy.
 
 I built Go Private Quickly because I wanted a single-click way to open
 a new private/incognito window. That is the entire purpose of the
-extension. GPQ has no settings, on any browser. The only thing it
-stores is a single flag noting that you've already seen the one-time
-welcome page — nothing about what you browse.
-
-That flag is stored in `chrome.storage.local`. It never leaves your
-device, never leaves your browser, and never reaches me or anyone else.
+extension. GPQ has no settings, on any browser, and nothing to
+remember: it stores nothing on your device and sends nothing anywhere.
 
 ## What GPQ collects
 
@@ -30,15 +25,16 @@ Nothing.
 
 ## What GPQ stores on your device
 
-Exactly one tiny value, well under one kilobyte:
+Nothing, from version 1.2.2 on Firefox and 1.3.1 on the Chromium
+browsers.
 
-| Key | Values | Purpose |
-| --- | --- | --- |
-| `onboardingShown` | `true` / `false` | Remembers that the one-time welcome page has been shown, so it doesn't re-open. |
-
-It lives in `chrome.storage.local`, never leaves your browser, is not
-synced, and says nothing about what you browse. It is the same on every
-browser: GPQ has no settings page and stores no other preferences.
+Earlier versions stored one tiny value: an `onboardingShown` flag
+(`true` / `false`) in `chrome.storage.local`, remembering that the
+one-time welcome page had been shown. It never left your browser, was
+not synced, and said nothing about what you browse. If you installed an
+earlier version, that flag may remain in your browser's local extension
+storage until you remove the extension; current versions no longer have
+the permission to read or write it.
 
 ## What GPQ transmits
 
@@ -48,10 +44,9 @@ third-party SDKs, no remote scripts, no CDN, no Google Fonts.
 Nothing.
 
 If you want technical confirmation, the extension's permissions list
-in your browser's extension manager will show that GPQ requests only
-the `storage` permission and no host permissions at all — your
-browser itself won't let it read or transmit page data even if it
-wanted to.
+in your browser's extension manager will show that GPQ requests no
+permissions and no host permissions at all — your browser itself
+won't let it read or transmit page data even if it wanted to.
 
 The only "external" links you'll see are in the onboarding page —
 links to this website and a `mailto:` link to the support email. Those
@@ -60,10 +55,11 @@ are made.
 
 ## What permissions GPQ requests, and why
 
-Only one, on every browser — Firefox and the Chromium browsers (Chrome,
-Edge, Brave, Arc, Vivaldi, etc.) alike: `"storage"`, used for the
-single local first-run flag above. GPQ has no options page and syncs
-nothing.
+None, on every browser — Firefox and the Chromium browsers (Chrome,
+Edge, Brave, Arc, Vivaldi, etc.) alike. GPQ has no options page and
+syncs nothing. (Versions before Firefox 1.2.2 and Chromium 1.3.1
+requested one permission, `"storage"`, for the first-run flag described
+above.)
 
 GPQ never changes any browser settings, so your security protections —
 Safe Browsing, phishing and malware protection, certificate and HTTPS

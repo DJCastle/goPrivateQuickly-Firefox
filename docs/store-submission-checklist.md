@@ -20,7 +20,7 @@ repo. Run the [testing checklist](testing-checklist.md) first.
 - [ ] Developer account active.
 - [ ] Manifest V3 with `browser_specific_settings.gecko` id +
       `strict_min_version`.
-- [ ] Permissions = `["storage"]` only (no `privacy` on Firefox).
+- [ ] No `permissions` key in the manifest (none requested; no `privacy` on Firefox).
 - [ ] Data collection declaration: **No** data collected or transmitted (the
       extension makes no external network requests).
 - [ ] Source code provided / repository linked (no minification or bundling —
