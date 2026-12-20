@@ -101,10 +101,11 @@ asked. No Raspberry Pi or self-hosted server in any project.
 
 ## Helpers and browser
 
-- Helpers start only where they are needed. The Xcode helpers (XcodeBuildMCP
-  and Xcode's `mcpbridge`) are declared in each Apple project's `.mcp.json`
-  (template `~/.claude/docs/mcp-project.json`), never at the account level.
-  Any other MCP server goes the same way.
+- Helpers start only where they are needed. The one Xcode helper, Xcode's own
+  `mcpbridge`, is declared in each Apple project's `.mcp.json` (template
+  `~/.claude/docs/mcp-project.json`), never at the account level. Any other
+  MCP server goes the same way. Builds and tests run through `xcodebuild` in
+  the shell; XcodeBuildMCP is retired.
 - Browser work runs in the AI Chrome profile: `~/.claude/bin/ai-chrome`
   (Claude in Chrome, Cloudflare and GitHub signed in). Never Don's own
   profiles; never sign it into anything else without asking.
