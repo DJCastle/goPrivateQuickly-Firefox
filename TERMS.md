@@ -1,10 +1,10 @@
-# Terms of Use — Go Private Quickly (GPQ)
+# Terms of Service — Go Private Quickly (GPQ)
 
 **Last updated:** December 20, 2026
 
 This file mirrors the page at https://codecraftedapps.com/extensions/go-private-quickly/terms.html, which is the version that governs; the website is updated first and this copy follows it.
 
-**This is the Terms of Service for Go Private Quickly.** Part 1 is about Go Private Quickly alone. Part 2 is the general CodeCraftedApps terms of service that applies to everything we publish. Where the two differ, Part 1 governs for Go Private Quickly.
+**This is the Terms of Service for Go Private Quickly.** Part 1 is about Go Private Quickly alone. Part 2 is the general CodeCraftedApps terms of service that applies to everything we publish. Where the two differ about the product’s facts, Part 1 governs for Go Private Quickly; the general sections on your rights, our responsibility and the law always apply.
 
 Part 1 updated December 20, 2026. Part 2 updated December 20, 2026.
 
@@ -38,11 +38,11 @@ GPQ does not see, log or judge what you do in the windows it opens, so it also c
 
 ### Licence and store terms
 
-The source code is open under the [MIT License](https://github.com/DJCastle/goPrivateQuickly-Chromium/blob/main/LICENSE) ([Firefox version](https://github.com/DJCastle/goPrivateQuickly-Firefox/blob/main/LICENSE)). You may read it, fork it, change it and build your own version under that licence. The name “Go Private Quickly”, the GPQ abbreviation and the mask icon are not part of the licence and remain ours; a copy or fork you distribute must not use them in a way that suggests it is ours. These Terms govern your use of the extension as installed from a store. Chrome, Brave, Microsoft Edge, Arc, Vivaldi and Firefox are trademarks of their owners; GPQ is not affiliated with or endorsed by any of them.
+The source code is open under the [MIT License](https://github.com/DJCastle/goPrivateQuickly-Chromium/blob/main/LICENSE), in both the [Chromium](https://github.com/DJCastle/goPrivateQuickly-Chromium) and [Firefox](https://github.com/DJCastle/goPrivateQuickly-Firefox) repositories. You may read it, fork it, change it and build your own version under that licence. The name “Go Private Quickly”, the GPQ abbreviation and the mask icon are not part of the licence and remain ours; a copy or fork you distribute must not use them in a way that suggests it is ours. These Terms govern your use of the extension as installed from a store. Chrome, Brave, Microsoft Edge, Arc, Vivaldi and Firefox are trademarks of their owners; GPQ is not affiliated with or endorsed by any of them.
 
 ## Part 2: General terms of service for everything CodeCraftedApps publishes
 
-**In plain words.** Everything CodeCraftedApps publishes is provided as is. Some of it is free and some is paid, but none of it comes with a promise that it is free of errors or that it will do what you expect. Keep your own backups, read what a tool does before you run it, and use it at your own risk. Where the law lets us, our responsibility for any loss is limited, usually to what you paid or a small fixed amount, whichever is more. Some rights the law gives you cannot be limited, and nothing here tries to. The rest of this page sets this out in the words a court expects.
+**In plain words.** These Terms were rewritten on December 20, 2026 and apply to anyone who was already using a Product from January 3, 2027; for everyone else they apply now. Everything CodeCraftedApps publishes is provided as is. Some of it is free and some is paid, but none of it comes with a promise that it is free of errors or that it will do what you expect. Keep your own backups, read what a tool does before you run it, and use it at your own risk. Where the law lets us, our responsibility for any loss is limited, usually to what you paid or a small fixed amount, whichever is more. Some rights the law gives you cannot be limited, and nothing here tries to. The rest of this page sets this out in the words a court expects.
 
 ### 1. Who we are and what these terms cover
 

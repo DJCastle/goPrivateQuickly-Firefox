@@ -113,8 +113,8 @@ Built by CodeCrafted Apps.
 - Website: [codecraftedapps.com/extensions](https://codecraftedapps.com/extensions)
 - Email: [support@codecraftedapps.com](mailto:support@codecraftedapps.com)
 - Privacy Policy: [codecraftedapps.com/extensions/go-private-quickly/privacy](https://codecraftedapps.com/extensions/go-private-quickly/privacy.html)
-- Terms of Use: [codecraftedapps.com/extensions/go-private-quickly/terms](https://codecraftedapps.com/extensions/go-private-quickly/terms.html)
+- Terms of Service: [codecraftedapps.com/extensions/go-private-quickly/terms](https://codecraftedapps.com/extensions/go-private-quickly/terms.html)
 
 GPQ is a side project. I plan to keep it working as browsers evolve,
 but there's no service-level commitment — see the
-[Terms of Use](TERMS.md) for the formal version of that disclaimer.
+[Terms of Service](TERMS.md) for the formal version of that disclaimer.

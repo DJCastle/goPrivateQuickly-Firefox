@@ -4,7 +4,7 @@
 
 This file mirrors the page at https://codecraftedapps.com/extensions/go-private-quickly/privacy.html, which is the version that governs; the website is updated first and this copy follows it.
 
-**This is the Privacy Policy for Go Private Quickly.** Part 1 is about Go Private Quickly alone. Part 2 is the general CodeCraftedApps privacy policy that applies to everything we publish. Where the two differ, Part 1 governs for Go Private Quickly.
+**This is the Privacy Policy for Go Private Quickly.** Part 1 is about Go Private Quickly alone. Part 2 is the general CodeCraftedApps privacy policy that applies to everything we publish. Where the two differ about the product’s facts, Part 1 governs for Go Private Quickly; the general sections on your rights, our responsibility and the law always apply.
 
 Part 1 updated December 20, 2026. Part 2 updated December 20, 2026.
 
@@ -20,7 +20,7 @@ Nothing from any web page. GPQ asks for no host permissions, so the browser does
 
 ### What it stores, and where
 
-The versions currently in the stores (Chromium 1.3.0, Firefox 1.2.1) keep one flag in the browser’s own extension storage, named onboardingShown, so the one-time welcome page is not opened again. It records nothing about your browsing, is not synced, and is deleted when you remove the extension. The next release drops the welcome page and this flag, and will request no permissions at all; this page will say so when it ships.
+The versions currently in the stores keep one flag in the browser’s own extension storage, named onboardingShown, so the one-time welcome page is not opened again. It records nothing about your browsing, is not synced, and is deleted when you remove the extension.
 
 ### What leaves your device
 
@@ -68,7 +68,7 @@ We use this information only to run the Products, answer you, fix problems and m
 
 ### 4. What we do not do
 
-We do not sell, rent or trade personal information. We do not use analytics, advertising or tracking in any Product or on this website, and our Products contain no third-party analytics or advertising code. We do not build profiles and we do not make automated decisions about you. We share personal information only with the service providers named on this page, as needed to deliver a Product or an email; when the law requires it; to protect someone’s safety or our rights; or with your consent.
+We do not sell, rent or trade personal information. We add no analytics, advertising or tracking of our own to any Product or to this website, and our Products contain no third-party analytics or advertising code; the only figures we see are the store and Cloudflare aggregates described in section 3. We do not build profiles and we do not make automated decisions about you. We share personal information only with the service providers named on this page, as needed to deliver a Product or an email; when the law requires it; to protect someone’s safety or our rights; or with your consent.
 
 ### 5. How long we keep it
 
