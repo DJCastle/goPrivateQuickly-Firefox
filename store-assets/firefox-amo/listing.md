@@ -1,5 +1,7 @@
 # Firefox Add-ons (AMO) — Listing Copy
 
+> **Do not paste this before version 1.2.2 is live in the store.** It says the extension asks for no permissions and stores nothing. That is true of 1.2.2; the version in the store today asks for `storage`.
+
 This document is structured so you can copy-paste each field straight
 into the Firefox Add-ons developer hub
 (addons.mozilla.org/developers/). AMO uses different field names than
