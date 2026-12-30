@@ -18,6 +18,10 @@ Version scheme: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   the private one shows the silver mask, whichever has focus. Before, both
   followed the focused window.
 
+- **The welcome page links to the Terms and the Privacy policy.** Its footer
+  now says that using GPQ means agreeing to the Terms, with a link to each
+  page on codecraftedapps.com. The links do nothing until clicked.
+
 ### Fixed
 
 - The welcome page's "Open Add-ons settings" button could not work: Firefox
